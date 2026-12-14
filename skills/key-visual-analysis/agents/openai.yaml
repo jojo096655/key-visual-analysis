@@ -1,0 +1,4 @@
+interface:
+  display_name: "拆解主视觉"
+  short_description: "提炼活动主视觉的视觉语言与游戏 UI 边框装饰风格和工艺"
+  default_prompt: "使用 $key-visual-analysis 拆解我提供的主视觉。"
